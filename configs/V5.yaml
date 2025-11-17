@@ -1,0 +1,34 @@
+CS01:
+  d_model: 27
+  nhead: 3            
+  num_layers: 1       
+  dim_ff: 42
+  dropout: 0.1
+  num_classes: 2
+  pooling: "mean"     # mean | cls | attn
+CS02:
+  d_model: 27
+  nhead: 3            
+  num_layers: 1       
+  dim_ff: 42
+  dropout: 0.1
+  num_classes: 2
+  pooling: "mean"     # mean | cls | attn
+CS03:
+  d_model: 520
+  nhead: 8            
+  num_layers: 2       
+  dim_ff: 1040
+  dropout: 0.1
+  num_classes: 2
+  pooling: "mean"     # mean | cls | attn
+
+
+
+train:
+  max_len: 512
+  lr: 0.0003
+  weight_decay: 0.03
+  batch_size: 32
+  epochs: 50
+  label_smoothing: 0.05

@@ -1,0 +1,14 @@
+# Ignore datasets and model artifacts
+content/
+models/
+
+# (Optional) ignore Python cache files
+__pycache__/
+*.pyc
+
+# macOS Finder settings file
+.DS_Store
+
+# Test files
+
+test*
